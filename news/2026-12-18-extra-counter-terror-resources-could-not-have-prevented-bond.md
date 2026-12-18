@@ -1,0 +1,10 @@
+---
+title: "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says"
+date: "2026-12-18T08:22:27Z"
+source: "BBC World"
+source_url: "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+category: "world"
+image: ""
+---
+
+The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.
